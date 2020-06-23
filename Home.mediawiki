@@ -1,0 +1,27 @@
+Welcome to the wireless-communication-application-development wiki!
+
+a communication system can be wired or wireless and its communication medium can be guided or unguided. in wired communication the medium is guided, which guides the signal to propagate from one point to another.
+
+on the other hand, wireless communication signals propagate through space without guidance. her our focus is mainly on how to model a wireless communication while transmitting through space and how to develop a desktop application which serves only for educational purpose. 
+
+here every communication system consists of a transmitter, channel, and receiver.
+
+in wireless communication the medium is space. Space permit signaling without guidance. 
+
+the question is how the transmission is accomplished without guidance? i.e the concept of the antenna.
+
+an antenna is a device that converts an electrical signal to Electromagnetic wave ant the transmitted end and vice versa at the receiver end. 
+``some of the wireless communications are
+1. Television and Radio Broadcasting
+2.Satellite Communication
+3.Radar
+4. Mobile Telephone System (Cellular Communication)
+5. Global Positioning System (GPS)
+6. Infrared Communication
+7. WLAN (Wi-Fi)
+8. Bluetooth
+9. Paging
+10. Cordless Phones
+11. Radio Frequency Identification (RFID)
+
+
